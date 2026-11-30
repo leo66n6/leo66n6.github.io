@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 查看最新视频文档
-      link: /1001
+      link: /1002
 
 features:
   - title: 图文同步
